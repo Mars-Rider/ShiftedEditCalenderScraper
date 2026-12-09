@@ -252,6 +252,14 @@ DESCRIPTION:Date: May 15 | Time: 8:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
 UID:shifted-edit-event-31@mycustomdomain.com
+DTSTART:20261211T173000
+DTEND:20261211T193000
+SUMMARY:friday night drags* @gofastent
+LOCATION:firebird motorsports park
+DESCRIPTION:Date: Dec 11 | Time: 5:30pm - 11:30pm
+END:VEVENT
+BEGIN:VEVENT
+UID:shifted-edit-event-32@mycustomdomain.com
 DTSTART:20261212T070000
 DTEND:20261212T090000
 SUMMARY:Fast Cars in Scottsdale
@@ -259,7 +267,7 @@ LOCATION:fourtillfour scottsdale
 DESCRIPTION:Date: Dec 12 | Time: 7:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-32@mycustomdomain.com
+UID:shifted-edit-event-33@mycustomdomain.com
 DTSTART:20261212T070000
 DTEND:20261212T090000
 SUMMARY:obsession car club tucson cars & coffee
@@ -267,7 +275,15 @@ LOCATION:4075 W Ina Rd, Tucson, AZ
 DESCRIPTION:Date: Dec 12 | Time: 7:00am – 10:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-33@mycustomdomain.com
+UID:shifted-edit-event-34@mycustomdomain.com
+DTSTART:20261212T070000
+DTEND:20261212T090000
+SUMMARY:xlr8 east tucson cars & coffee toy drive
+LOCATION:Musselman Honda Circuit, tucson, az
+DESCRIPTION:Date: Dec 12 | Time: 7:00am - 10:00am
+END:VEVENT
+BEGIN:VEVENT
+UID:shifted-edit-event-35@mycustomdomain.com
 DTSTART:20261212T070000
 DTEND:20261212T090000
 SUMMARY:Queen Creek Cars & Coffee
@@ -275,15 +291,7 @@ LOCATION:Rock Point Church
 DESCRIPTION:Date: Dec 12 | Time: 7:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-34@mycustomdomain.com
-DTSTART:20261212T070000
-DTEND:20261212T090000
-SUMMARY:West Valley Cars & Coffee
-LOCATION:9828 W Northern Ave #1720, Peoria, AZ
-DESCRIPTION:Date: Dec 12 | Time: 7:00am - 10:00am
-END:VEVENT
-BEGIN:VEVENT
-UID:shifted-edit-event-35@mycustomdomain.com
+UID:shifted-edit-event-36@mycustomdomain.com
 DTSTART:20261212T070000
 DTEND:20261212T090000
 SUMMARY:toy drive
@@ -291,7 +299,7 @@ LOCATION:the vault of scottsdale
 DESCRIPTION:Date: Dec 12 | Time: 7:00am - 9:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-36@mycustomdomain.com
+UID:shifted-edit-event-37@mycustomdomain.com
 DTSTART:20261212T070000
 DTEND:20261212T090000
 SUMMARY:West Valley Cars & Coffee
@@ -299,7 +307,7 @@ LOCATION:9828 W Northern Ave #1720, Peoria, AZ
 DESCRIPTION:Date: Dec 12 | Time: 7:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-37@mycustomdomain.com
+UID:shifted-edit-event-38@mycustomdomain.com
 DTSTART:20261212T080000
 DTEND:20261212T100000
 SUMMARY:coffee & crawlers desert rat
@@ -307,7 +315,7 @@ LOCATION:4453 S Rural Rd, Tempe, AZ
 DESCRIPTION:Date: Dec 12 | Time: 8:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-38@mycustomdomain.com
+UID:shifted-edit-event-39@mycustomdomain.com
 DTSTART:20261212T080000
 DTEND:20261212T100000
 SUMMARY:cars @ casa @coffinandtrout
@@ -315,15 +323,15 @@ LOCATION:7131 W Ray Rd, Chandler, AZ
 DESCRIPTION:Date: Dec 12 | Time: 8:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-39@mycustomdomain.com
+UID:shifted-edit-event-40@mycustomdomain.com
 DTSTART:20261212T080000
 DTEND:20261212T100000
-SUMMARY:Cars & Coffee at La Encantada
+SUMMARY:Cars & Coffee at La Encantada & toy drive
 LOCATION:2905 E Skyline Dr, Tucson, AZ
-DESCRIPTION:Date: Dec 12 | Time: 8:00am
+DESCRIPTION:Date: Dec 12 | Time: 8:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-40@mycustomdomain.com
+UID:shifted-edit-event-41@mycustomdomain.com
 DTSTART:20261212T220000
 DTEND:20261212T000000
 SUMMARY:@chap.car.club Car Show
@@ -331,7 +339,23 @@ LOCATION:6935 E GOLD DUST AVE, SCOTTSDALE, AZ
 DESCRIPTION:Date: Dec 12 | Time: 10:00am - 12:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-41@mycustomdomain.com
+UID:shifted-edit-event-42@mycustomdomain.com
+DTSTART:20261212T220000
+DTEND:20261212T000000
+SUMMARY:Toy Drive & Biker Meet Up @cleannuff
+LOCATION:2677 E Willis Rd, Chandler, AZ
+DESCRIPTION:Date: Dec 12 | Time: 10:00AM - 2:00PM
+END:VEVENT
+BEGIN:VEVENT
+UID:shifted-edit-event-43@mycustomdomain.com
+DTSTART:20261212T220000
+DTEND:20261212T000000
+SUMMARY:X&#x27;s Toy Drive @motostreet.official
+LOCATION:Hurts Donut Company, Tempe, AZ
+DESCRIPTION:Date: Dec 12 | Time: 10:00am - 1:00pm
+END:VEVENT
+BEGIN:VEVENT
+UID:shifted-edit-event-44@mycustomdomain.com
 DTSTART:20261212T103000
 DTEND:20261212T123000
 SUMMARY:Ruggiero&#x27;s Car Meat
@@ -339,7 +363,7 @@ LOCATION:23954 S Power Rd, Gilbert, AZ
 DESCRIPTION:Date: Dec 12 | Time: 10:30am - 11:30am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-42@mycustomdomain.com
+UID:shifted-edit-event-45@mycustomdomain.com
 DTSTART:20261212T130000
 DTEND:20261212T150000
 SUMMARY:road to riches car show & market @beamushroom
@@ -347,15 +371,31 @@ LOCATION:240 S Washington St, Chandler, AZ
 DESCRIPTION:Date: Dec 12 | Time: 1:00pm - 6:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-43@mycustomdomain.com
-DTSTART:20261212T130000
-DTEND:20261212T150000
-SUMMARY:bam foundation road to riches car show
-LOCATION:240 S Washington St, Chandler, AZ
-DESCRIPTION:Date: Dec 12 | Time: 1:00pm - 6:00pm
+UID:shifted-edit-event-46@mycustomdomain.com
+DTSTART:20261212T163000
+DTEND:20261212T183000
+SUMMARY:@hardyvehicledesigns Car Show
+LOCATION:1938 E Broadway Rd, Tempe AZ
+DESCRIPTION:Date: Dec 12 | Time: 4:30pm - 7:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-44@mycustomdomain.com
+UID:shifted-edit-event-47@mycustomdomain.com
+DTSTART:20261212T163000
+DTEND:20261212T183000
+SUMMARY:Christmas Wonderland Toy Drive @desert_speed_society
+LOCATION:21844 N 19th Ave, Phoenix, AZ
+DESCRIPTION:Date: Dec 12 | Time: 4:30PM - 7:30PM
+END:VEVENT
+BEGIN:VEVENT
+UID:shifted-edit-event-48@mycustomdomain.com
+DTSTART:20261212T170000
+DTEND:20261212T190000
+SUMMARY:anthem nights car show @anthem.carsandcoffee
+LOCATION:Outlets North Phoenix
+DESCRIPTION:Date: Dec 12 | Time: 5:00pm - 8:00pm
+END:VEVENT
+BEGIN:VEVENT
+UID:shifted-edit-event-49@mycustomdomain.com
 DTSTART:20261212T180000
 DTEND:20261212T200000
 SUMMARY:toy drive @avondaletoyota
@@ -363,7 +403,7 @@ LOCATION:10005 Papago Fwy, Avondale, AZ
 DESCRIPTION:Date: Dec 12 | Time: 6:00pm - 9:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-45@mycustomdomain.com
+UID:shifted-edit-event-50@mycustomdomain.com
 DTSTART:20261212T190000
 DTEND:20261212T210000
 SUMMARY:santa&#x27;s slurpy saturday @az.drivn
@@ -371,15 +411,39 @@ LOCATION:3725 S Val Vista Dr, Gilbert, AZ
 DESCRIPTION:Date: Dec 12 | Time: 7:00pm - 11:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-46@mycustomdomain.com
-DTSTART:20261213T000000
-DTEND:20261213T020000
-SUMMARY:fcp euro
-LOCATION:fcp euro, mesa
-DESCRIPTION:Date: Dec 13 | Time: TBD
+UID:shifted-edit-event-51@mycustomdomain.com
+DTSTART:20261212T190000
+DTEND:20261212T210000
+SUMMARY:7-eleven ugly sweater bike night
+LOCATION:5303 w bell rd, glendale, az
+DESCRIPTION:Date: Dec 12 | Time: 7:00pm - 11:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-47@mycustomdomain.com
+UID:shifted-edit-event-52@mycustomdomain.com
+DTSTART:20261212T193000
+DTEND:20261212T213000
+SUMMARY:Cars, Cakes, Coffee After Dark @mikedsfamousfunnelcakes
+LOCATION:2820 E University Dr UNIT 110, Mesa, AZ
+DESCRIPTION:Date: Dec 12 | Time: 7:30pm - 11:30pm
+END:VEVENT
+BEGIN:VEVENT
+UID:shifted-edit-event-53@mycustomdomain.com
+DTSTART:20261212T200000
+DTEND:20261212T220000
+SUMMARY:what stance meet @hennyk___
+LOCATION:7521 W Cactus Rd, Peoria, AZ
+DESCRIPTION:Date: Dec 12 | Time: 8:00pm - 12:00am
+END:VEVENT
+BEGIN:VEVENT
+UID:shifted-edit-event-54@mycustomdomain.com
+DTSTART:20261213T063000
+DTEND:20261213T083000
+SUMMARY:Benz Pre-Meet @mercedesofaz
+LOCATION:4908 S Power Rd, Mesa, AZ
+DESCRIPTION:Date: Dec 13 | Time: 6:30am - 7:15am
+END:VEVENT
+BEGIN:VEVENT
+UID:shifted-edit-event-55@mycustomdomain.com
 DTSTART:20261213T070000
 DTEND:20261213T090000
 SUMMARY:Aircooled Volkswagens
@@ -387,7 +451,7 @@ LOCATION:fourtillfour scottsdale
 DESCRIPTION:Date: Dec 13 | Time: 7:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-48@mycustomdomain.com
+UID:shifted-edit-event-56@mycustomdomain.com
 DTSTART:20261213T070000
 DTEND:20261213T090000
 SUMMARY:alpio&#x27;s at troon cars & coffee
@@ -395,7 +459,23 @@ LOCATION:10452 E Jomax Rd, Scottsdale, AZ
 DESCRIPTION:Date: Dec 13 | Time: 7:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-49@mycustomdomain.com
+UID:shifted-edit-event-57@mycustomdomain.com
+DTSTART:20261213T070000
+DTEND:20261213T090000
+SUMMARY:@justdrivingclub Christmas Toy Drive
+LOCATION:Alpio&#x27;s at Troon
+DESCRIPTION:Date: Dec 13 | Time: 7:00AM - 10:00AM
+END:VEVENT
+BEGIN:VEVENT
+UID:shifted-edit-event-58@mycustomdomain.com
+DTSTART:20261213T200000
+DTEND:20261213T220000
+SUMMARY:fcp euro
+LOCATION:fcp euro, mesa, az
+DESCRIPTION:Date: Dec 13 | Time: 8:00am - 12:00pm
+END:VEVENT
+BEGIN:VEVENT
+UID:shifted-edit-event-59@mycustomdomain.com
 DTSTART:20261213T080000
 DTEND:20261213T100000
 SUMMARY:Vistancia Car Club Peoria
@@ -403,7 +483,7 @@ LOCATION:25311 N Lake Pleasant Pkwy, Peoria, AZ
 DESCRIPTION:Date: Dec 13 | Time: 8:00am - 10:30am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-50@mycustomdomain.com
+UID:shifted-edit-event-60@mycustomdomain.com
 DTSTART:20261213T080000
 DTEND:20261213T100000
 SUMMARY:chandler cars & coffee @Volturoluxurylifestyle
@@ -411,7 +491,7 @@ LOCATION:3 S Arizona Ave, Chandler, AZ
 DESCRIPTION:Date: Dec 13 | Time: 8:00am - 11:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-51@mycustomdomain.com
+UID:shifted-edit-event-61@mycustomdomain.com
 DTSTART:20261213T080000
 DTEND:20261213T100000
 SUMMARY:kyusha club toy drive
@@ -419,7 +499,7 @@ LOCATION:1018 N 1st St, Phoenix, AZ
 DESCRIPTION:Date: Dec 13 | Time: 8:00am - 11:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-52@mycustomdomain.com
+UID:shifted-edit-event-62@mycustomdomain.com
 DTSTART:20261213T200000
 DTEND:20261213T220000
 SUMMARY:sunday motoring meet @fcpeuro
@@ -427,7 +507,23 @@ LOCATION:fcp euro, mesa, az
 DESCRIPTION:Date: Dec 13 | Time: 8:00am - 12:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-53@mycustomdomain.com
+UID:shifted-edit-event-63@mycustomdomain.com
+DTSTART:20261213T080000
+DTEND:20261213T100000
+SUMMARY:Lakefront GT Cars & Coffee
+LOCATION:7501 E McCormick Pkwy, Scottsdale, AZ
+DESCRIPTION:Date: Dec 13 | Time: 8:00am - 10:00am
+END:VEVENT
+BEGIN:VEVENT
+UID:shifted-edit-event-64@mycustomdomain.com
+DTSTART:20261213T210000
+DTEND:20261213T230000
+SUMMARY:Yotas & Coffee
+LOCATION:808 social az, peoria, az
+DESCRIPTION:Date: Dec 13 | Time: 9:00am - 1:00pm
+END:VEVENT
+BEGIN:VEVENT
+UID:shifted-edit-event-65@mycustomdomain.com
 DTSTART:20261213T120000
 DTEND:20261213T140000
 SUMMARY:Boostmas Car Show @nextleveledits_az
@@ -435,23 +531,39 @@ LOCATION:2340 W Bell Rd #116, Phoenix, AZ
 DESCRIPTION:Date: Dec 13 | Time: 12:00pm - 6:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-54@mycustomdomain.com
-DTSTART:20261213T120000
-DTEND:20261213T140000
-SUMMARY:boostmas car show* @the_team_renegade
-LOCATION:2340 W Bell Rd, Phoenix, AZ
-DESCRIPTION:Date: Dec 13 | Time: 12:00pm - 6:00pm
+UID:shifted-edit-event-66@mycustomdomain.com
+DTSTART:20261213T123000
+DTEND:20261213T143000
+SUMMARY:PHX to Prescott cruise @streetheatsociety
+LOCATION:19848 N 27th Ave, Phoenix, AZ
+DESCRIPTION:Date: Dec 13 | Time: 12:30pm - 6:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-55@mycustomdomain.com
-DTSTART:20261219T000000
-DTEND:20261219T020000
-SUMMARY:chrome for christmas @glendalemajestics
-LOCATION:TBD
-DESCRIPTION:Date: Dec 19 | Time: TBD
+UID:shifted-edit-event-67@mycustomdomain.com
+DTSTART:20261213T130000
+DTEND:20261213T150000
+SUMMARY:cars & brunch @stacksproductions.llc
+LOCATION:3830 E Ray Rd, Phoenix, AZ
+DESCRIPTION:Date: Dec 13 | Time: 1:00pm - 4:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-56@mycustomdomain.com
+UID:shifted-edit-event-68@mycustomdomain.com
+DTSTART:20261213T143000
+DTEND:20261213T163000
+SUMMARY:toy & clothing drive @c10clubtucson
+LOCATION:Reid Park, Tucson, AZ
+DESCRIPTION:Date: Dec 13 | Time: 2:30PM
+END:VEVENT
+BEGIN:VEVENT
+UID:shifted-edit-event-69@mycustomdomain.com
+DTSTART:20261213T180000
+DTEND:20261213T200000
+SUMMARY:Midnight Mayhem Toy Drive @Brokenskulls2026
+LOCATION:20710 E Victoria Ln, Queen Creek, AZ
+DESCRIPTION:Date: Dec 13 | Time: 6:00PM - 10:00PM
+END:VEVENT
+BEGIN:VEVENT
+UID:shifted-edit-event-70@mycustomdomain.com
 DTSTART:20261219T070000
 DTEND:20261219T090000
 SUMMARY:shakedown Vintage European & JDM
@@ -459,7 +571,7 @@ LOCATION:fourtillfour scottsdale
 DESCRIPTION:Date: Dec 19 | Time: 7:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-57@mycustomdomain.com
+UID:shifted-edit-event-71@mycustomdomain.com
 DTSTART:20261219T070000
 DTEND:20261219T090000
 SUMMARY:mesa cars & coffee toy drive
@@ -467,7 +579,7 @@ LOCATION:1850 S Val Vista Dr, Mesa, AZ
 DESCRIPTION:Date: Dec 19 | Time: 7:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-58@mycustomdomain.com
+UID:shifted-edit-event-72@mycustomdomain.com
 DTSTART:20261219T070000
 DTEND:20261219T090000
 SUMMARY:@carbon.detailsaz Social
@@ -475,7 +587,7 @@ LOCATION:2450 W Broadway Rd #113, Mesa, AZ
 DESCRIPTION:Date: Dec 19 | Time: 7:00am - 11:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-59@mycustomdomain.com
+UID:shifted-edit-event-73@mycustomdomain.com
 DTSTART:20261219T070000
 DTEND:20261219T090000
 SUMMARY:Automotive Dynamics Cars & Coffee
@@ -483,7 +595,15 @@ LOCATION:9902 W Santa Fe Dr, Sun City, AZ
 DESCRIPTION:Date: Dec 19 | Time: 7:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-60@mycustomdomain.com
+UID:shifted-edit-event-74@mycustomdomain.com
+DTSTART:20261219T070000
+DTEND:20261219T090000
+SUMMARY:cars & coffee social @carbon.detailsaz
+LOCATION:2450 W Broadway Rd, Mesa, AZ
+DESCRIPTION:Date: Dec 19 | Time: 7:00am - 11:00am
+END:VEVENT
+BEGIN:VEVENT
+UID:shifted-edit-event-75@mycustomdomain.com
 DTSTART:20261219T080000
 DTEND:20261219T100000
 SUMMARY:Penske Cars & Coffee
@@ -491,7 +611,7 @@ LOCATION:penske Racing Museum
 DESCRIPTION:Date: Dec 19 | Time: 8:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-61@mycustomdomain.com
+UID:shifted-edit-event-76@mycustomdomain.com
 DTSTART:20261219T080000
 DTEND:20261219T100000
 SUMMARY:be kind cars & coffee
@@ -499,7 +619,7 @@ LOCATION:3322 N Glassford Hill Rd, Prescott Valley, AZ
 DESCRIPTION:Date: Dec 19 | Time: 8:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-62@mycustomdomain.com
+UID:shifted-edit-event-77@mycustomdomain.com
 DTSTART:20261219T200000
 DTEND:20261219T220000
 SUMMARY:Roadrunner Saloon cars & coffee
@@ -507,7 +627,7 @@ LOCATION:47801 N Black Canyon Hwy, New River, AZ
 DESCRIPTION:Date: Dec 19 | Time: 8:00am - 12:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-63@mycustomdomain.com
+UID:shifted-edit-event-78@mycustomdomain.com
 DTSTART:20261219T080000
 DTEND:20261219T100000
 SUMMARY:chapman cars & coffee
@@ -515,7 +635,7 @@ LOCATION:mercedes-benz of tucson
 DESCRIPTION:Date: Dec 19 | Time: 8:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-64@mycustomdomain.com
+UID:shifted-edit-event-79@mycustomdomain.com
 DTSTART:20261219T080000
 DTEND:20261219T100000
 SUMMARY:cars & coffee @yimmiescoffee
@@ -523,7 +643,7 @@ LOCATION:6750 W Peoria Ave #113, Peoria, AZ
 DESCRIPTION:Date: Dec 19 | Time: 8:00am - 11:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-65@mycustomdomain.com
+UID:shifted-edit-event-80@mycustomdomain.com
 DTSTART:20261219T220000
 DTEND:20261219T000000
 SUMMARY:40 years of m3 @avantsofficial
@@ -531,7 +651,7 @@ LOCATION:crossroad autoworks, fountain hills, az
 DESCRIPTION:Date: Dec 19 | Time: 10:00am - 1:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-66@mycustomdomain.com
+UID:shifted-edit-event-81@mycustomdomain.com
 DTSTART:20261219T120000
 DTEND:20261219T140000
 SUMMARY:@westsidewheelersaz Off Road Meet
@@ -539,7 +659,7 @@ LOCATION:Wulf Off-Road Accessories, peoria, az
 DESCRIPTION:Date: Dec 19 | Time: 12:00pm - 2:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-67@mycustomdomain.com
+UID:shifted-edit-event-82@mycustomdomain.com
 DTSTART:20261219T130000
 DTEND:20261219T150000
 SUMMARY:driven to give @midnight.carculture
@@ -547,7 +667,15 @@ LOCATION:1100 E Pima Mine Rd, Sahuarita, AZ
 DESCRIPTION:Date: Dec 19 | Time: 1:00pm - 7:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-68@mycustomdomain.com
+UID:shifted-edit-event-83@mycustomdomain.com
+DTSTART:20261219T160000
+DTEND:20261219T180000
+SUMMARY:chrome for christmas @glendalemajestics
+LOCATION:glendale 9 drive-in
+DESCRIPTION:Date: Dec 19 | Time: 4:00pm
+END:VEVENT
+BEGIN:VEVENT
+UID:shifted-edit-event-84@mycustomdomain.com
 DTSTART:20261219T170000
 DTEND:20261219T190000
 SUMMARY:cars & candy @candy_world_llc
@@ -555,7 +683,15 @@ LOCATION:9136 E Valencia Rd, Tucson, AZ
 DESCRIPTION:Date: Dec 19 | Time: 5:00pm - 7:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-69@mycustomdomain.com
+UID:shifted-edit-event-85@mycustomdomain.com
+DTSTART:20261219T190000
+DTEND:20261219T210000
+SUMMARY:7-eleven ugly sweater bike night
+LOCATION:5303 w bell rd, glendale, az
+DESCRIPTION:Date: Dec 19 | Time: 7:00pm - 11:00pm
+END:VEVENT
+BEGIN:VEVENT
+UID:shifted-edit-event-86@mycustomdomain.com
 DTSTART:20261220T193000
 DTEND:20261220T213000
 SUMMARY:caffe vita cars & coffee
@@ -563,7 +699,23 @@ LOCATION:509 W McDowell Rd, Phoenix, AZ
 DESCRIPTION:Date: Dec 20 | Time: 7:30am - 12:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-70@mycustomdomain.com
+UID:shifted-edit-event-87@mycustomdomain.com
+DTSTART:20261220T080000
+DTEND:20261220T100000
+SUMMARY:Cars & Coffee @raww__society
+LOCATION:7115 S Val Vista Dr, Gilbert, AZ
+DESCRIPTION:Date: Dec 20 | Time: 8:00am - 10:00am
+END:VEVENT
+BEGIN:VEVENT
+UID:shifted-edit-event-88@mycustomdomain.com
+DTSTART:20261220T180000
+DTEND:20261220T200000
+SUMMARY:Giving Back With HorsePower Toy Drive @Brokenskulls2026
+LOCATION:20852 E Ocotillo Rd, Queen Creek, AZ
+DESCRIPTION:Date: Dec 20 | Time: 6:00PM - 10:00PM
+END:VEVENT
+BEGIN:VEVENT
+UID:shifted-edit-event-89@mycustomdomain.com
 DTSTART:20261226T070000
 DTEND:20261226T090000
 SUMMARY:vintage offroad
@@ -571,7 +723,7 @@ LOCATION:fourtillfour scottsdale
 DESCRIPTION:Date: Dec 26 | Time: 7:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-71@mycustomdomain.com
+UID:shifted-edit-event-90@mycustomdomain.com
 DTSTART:20261226T090000
 DTEND:20261226T110000
 SUMMARY:supercar saturday
@@ -579,7 +731,7 @@ LOCATION:mclaren north scottsdale
 DESCRIPTION:Date: Dec 26 | Time: 9:00am - 11:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-72@mycustomdomain.com
+UID:shifted-edit-event-91@mycustomdomain.com
 DTSTART:20261227T070000
 DTEND:20261227T090000
 SUMMARY:cars & croissants
@@ -587,7 +739,7 @@ LOCATION:22721 S Ellsworth Rd, Queen Creek, AZ
 DESCRIPTION:Date: Dec 27 | Time: 7:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-73@mycustomdomain.com
+UID:shifted-edit-event-92@mycustomdomain.com
 DTSTART:20261227T080000
 DTEND:20261227T100000
 SUMMARY:Custom Cars & Coffee of Central Phoenix
@@ -595,7 +747,7 @@ LOCATION:711 E Missouri Ave, Phoenix, AZ
 DESCRIPTION:Date: Dec 27 | Time: 8:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-74@mycustomdomain.com
+UID:shifted-edit-event-93@mycustomdomain.com
 DTSTART:20261227T200000
 DTEND:20261227T220000
 SUMMARY:Ziggi&#x27;s Cars & Coffee Gilbert
@@ -603,7 +755,7 @@ LOCATION:860 E Williams Field Rd, Gilbert, AZ
 DESCRIPTION:Date: Dec 27 | Time: 8:00am - 12:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-75@mycustomdomain.com
+UID:shifted-edit-event-94@mycustomdomain.com
 DTSTART:20261227T150000
 DTEND:20261227T170000
 SUMMARY:a mountain meet @99cent.dreams.cc
@@ -611,7 +763,7 @@ LOCATION:Sentinel Peak, tucson, az
 DESCRIPTION:Date: Dec 27 | Time: 3:00pm - sunset
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-76@mycustomdomain.com
+UID:shifted-edit-event-95@mycustomdomain.com
 DTSTART:20260109T070000
 DTEND:20260109T090000
 SUMMARY:West Valley Cars & Coffee
