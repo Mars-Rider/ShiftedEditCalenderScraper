@@ -412,6 +412,14 @@ DESCRIPTION:Date: Dec 19 | Time: 8:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
 UID:shifted-edit-event-51@mycustomdomain.com
+DTSTART:20261219T080000
+DTEND:20261219T100000
+SUMMARY:cars & coffee toy drive @grantmotorgroup
+LOCATION:12811 N Tatum Blvd, Phoenix, AZ
+DESCRIPTION:Date: Dec 19 | Time: 8:00am
+END:VEVENT
+BEGIN:VEVENT
+UID:shifted-edit-event-52@mycustomdomain.com
 DTSTART:20261219T210000
 DTEND:20261219T230000
 SUMMARY:Gateway barbershop X Az imperial towing Toy drive
@@ -419,7 +427,7 @@ LOCATION:4902 S Val Vista Dr, Gilbert, AZ
 DESCRIPTION:Date: Dec 19 | Time: 9:00am - 2:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-52@mycustomdomain.com
+UID:shifted-edit-event-53@mycustomdomain.com
 DTSTART:20261219T220000
 DTEND:20261219T000000
 SUMMARY:40 years of m3 @avantsofficial
@@ -427,7 +435,7 @@ LOCATION:crossroad autoworks, fountain hills, az
 DESCRIPTION:Date: Dec 19 | Time: 10:00am - 1:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-53@mycustomdomain.com
+UID:shifted-edit-event-54@mycustomdomain.com
 DTSTART:20261219T110000
 DTEND:20261219T130000
 SUMMARY:@tuning_gruppe Toy Drive
@@ -435,7 +443,7 @@ LOCATION:4810 S 40th St #2, Phoenix, AZ
 DESCRIPTION:Date: Dec 19 | Time: 11:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-54@mycustomdomain.com
+UID:shifted-edit-event-55@mycustomdomain.com
 DTSTART:20261219T120000
 DTEND:20261219T140000
 SUMMARY:@westsidewheelersaz Off Road Meet
@@ -443,7 +451,7 @@ LOCATION:Wulf Off-Road Accessories, peoria, az
 DESCRIPTION:Date: Dec 19 | Time: 12:00pm - 2:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-55@mycustomdomain.com
+UID:shifted-edit-event-56@mycustomdomain.com
 DTSTART:20261219T130000
 DTEND:20261219T150000
 SUMMARY:driven to give @midnight.carculture
@@ -451,7 +459,7 @@ LOCATION:1100 E Pima Mine Rd, Sahuarita, AZ
 DESCRIPTION:Date: Dec 19 | Time: 1:00pm - 7:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-56@mycustomdomain.com
+UID:shifted-edit-event-57@mycustomdomain.com
 DTSTART:20261219T140000
 DTEND:20261219T160000
 SUMMARY:Winter Festival @az_trackstars
@@ -459,7 +467,7 @@ LOCATION:10020 W Ball Park Blvd, Glendale, AZ
 DESCRIPTION:Date: Dec 19 | Time: 2:00pm - 7:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-57@mycustomdomain.com
+UID:shifted-edit-event-58@mycustomdomain.com
 DTSTART:20261219T160000
 DTEND:20261219T180000
 SUMMARY:chrome for christmas @glendalemajestics
@@ -467,7 +475,7 @@ LOCATION:glendale 9 drive-in
 DESCRIPTION:Date: Dec 19 | Time: 4:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-58@mycustomdomain.com
+UID:shifted-edit-event-59@mycustomdomain.com
 DTSTART:20261219T160000
 DTEND:20261219T180000
 SUMMARY:bike meet & cruise @ninjagraves
@@ -475,7 +483,7 @@ LOCATION:2255 N 44th St, Phoenix, AZ
 DESCRIPTION:Date: Dec 19 | Time: 4:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-59@mycustomdomain.com
+UID:shifted-edit-event-60@mycustomdomain.com
 DTSTART:20261219T170000
 DTEND:20261219T190000
 SUMMARY:cars & candy @candy_world_llc
@@ -483,7 +491,7 @@ LOCATION:9136 E Valencia Rd, Tucson, AZ
 DESCRIPTION:Date: Dec 19 | Time: 5:00pm - 7:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-60@mycustomdomain.com
+UID:shifted-edit-event-61@mycustomdomain.com
 DTSTART:20261219T190000
 DTEND:20261219T210000
 SUMMARY:7-eleven ugly sweater bike night
@@ -491,7 +499,7 @@ LOCATION:5303 w bell rd, glendale, az
 DESCRIPTION:Date: Dec 19 | Time: 7:00pm - 11:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-61@mycustomdomain.com
+UID:shifted-edit-event-62@mycustomdomain.com
 DTSTART:20261219T190000
 DTEND:20261219T210000
 SUMMARY:park & chill @deluxe.carclub
@@ -499,7 +507,7 @@ LOCATION:1695 S Santan Village Pkwy, Gilbert, AZ
 DESCRIPTION:Date: Dec 19 | Time: 7:00pm - 10:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-62@mycustomdomain.com
+UID:shifted-edit-event-63@mycustomdomain.com
 DTSTART:20261219T190000
 DTEND:20261219T210000
 SUMMARY:Midnight Lights @stacksproductions.llc
@@ -507,7 +515,7 @@ LOCATION:Gnarly Rose Vintage
 DESCRIPTION:Date: Dec 19 | Time: 7:00pm - 11:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-63@mycustomdomain.com
+UID:shifted-edit-event-64@mycustomdomain.com
 DTSTART:20261220T193000
 DTEND:20261220T213000
 SUMMARY:caffe vita cars & coffee
@@ -515,7 +523,7 @@ LOCATION:509 W McDowell Rd, Phoenix, AZ
 DESCRIPTION:Date: Dec 20 | Time: 7:30am - 12:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-64@mycustomdomain.com
+UID:shifted-edit-event-65@mycustomdomain.com
 DTSTART:20261220T080000
 DTEND:20261220T100000
 SUMMARY:Cars & Coffee @raww__society
@@ -523,7 +531,7 @@ LOCATION:7115 S Val Vista Dr, Gilbert, AZ
 DESCRIPTION:Date: Dec 20 | Time: 8:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-65@mycustomdomain.com
+UID:shifted-edit-event-66@mycustomdomain.com
 DTSTART:20261220T200000
 DTEND:20261220T220000
 SUMMARY:cruz&#x27;n @ phil&#x27;s
@@ -531,7 +539,7 @@ LOCATION:phil&#x27;s filling station, fountain hills, az
 DESCRIPTION:Date: Dec 20 | Time: 8:00am - 12:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-66@mycustomdomain.com
+UID:shifted-edit-event-67@mycustomdomain.com
 DTSTART:20261220T230000
 DTEND:20261220T010000
 SUMMARY:Cars & Coffee @streetheatsociety
@@ -539,7 +547,7 @@ LOCATION:1495 N Dysart Rd, Avondale, AZ
 DESCRIPTION:Date: Dec 20 | Time: 11:00am - 2:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-67@mycustomdomain.com
+UID:shifted-edit-event-68@mycustomdomain.com
 DTSTART:20261220T170000
 DTEND:20261220T190000
 SUMMARY:Sunday night cruise in
@@ -547,7 +555,7 @@ LOCATION:300 W Apache Trail, Apache Junction, AZ
 DESCRIPTION:Date: Dec 20 | Time: 5:00pm - 9:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-68@mycustomdomain.com
+UID:shifted-edit-event-69@mycustomdomain.com
 DTSTART:20261220T180000
 DTEND:20261220T200000
 SUMMARY:Giving Back With HorsePower Toy Drive @Brokenskulls2026
@@ -555,7 +563,7 @@ LOCATION:20852 E Ocotillo Rd, Queen Creek, AZ
 DESCRIPTION:Date: Dec 20 | Time: 6:00PM - 10:00PM
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-69@mycustomdomain.com
+UID:shifted-edit-event-70@mycustomdomain.com
 DTSTART:20261225T193000
 DTEND:20261225T213000
 SUMMARY:@hellsent.club friday meet Christmas night
@@ -563,7 +571,7 @@ LOCATION:1316 S Gilbert Rd, Mesa, AZ
 DESCRIPTION:Date: Dec 25 | Time: 7:30pm - 10:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-70@mycustomdomain.com
+UID:shifted-edit-event-71@mycustomdomain.com
 DTSTART:20261226T070000
 DTEND:20261226T090000
 SUMMARY:vintage offroad
@@ -571,7 +579,7 @@ LOCATION:fourtillfour scottsdale
 DESCRIPTION:Date: Dec 26 | Time: 7:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-71@mycustomdomain.com
+UID:shifted-edit-event-72@mycustomdomain.com
 DTSTART:20261226T070000
 DTEND:20261226T090000
 SUMMARY:The Toy Barn Cars & Coffee @ Lone Mountain
@@ -579,7 +587,7 @@ LOCATION:4504 E. Lone Mountain Rd, Cave Creek, AZ
 DESCRIPTION:Date: Dec 26 | Time: 7:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-72@mycustomdomain.com
+UID:shifted-edit-event-73@mycustomdomain.com
 DTSTART:20261226T090000
 DTEND:20261226T110000
 SUMMARY:supercar saturday
@@ -587,7 +595,7 @@ LOCATION:mclaren north scottsdale
 DESCRIPTION:Date: Dec 26 | Time: 9:00am - 11:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-73@mycustomdomain.com
+UID:shifted-edit-event-74@mycustomdomain.com
 DTSTART:20261227T070000
 DTEND:20261227T090000
 SUMMARY:cars & croissants
@@ -595,7 +603,7 @@ LOCATION:22721 S Ellsworth Rd, Queen Creek, AZ
 DESCRIPTION:Date: Dec 27 | Time: 7:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-74@mycustomdomain.com
+UID:shifted-edit-event-75@mycustomdomain.com
 DTSTART:20261227T070000
 DTEND:20261227T090000
 SUMMARY:air & water @air_and_water_porsches_only
@@ -603,7 +611,7 @@ LOCATION:hava java coffee house, mesa, az
 DESCRIPTION:Date: Dec 27 | Time: 7:00am - 9:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-75@mycustomdomain.com
+UID:shifted-edit-event-76@mycustomdomain.com
 DTSTART:20261227T080000
 DTEND:20261227T100000
 SUMMARY:Custom Cars & Coffee of Central Phoenix
@@ -611,7 +619,7 @@ LOCATION:711 E Missouri Ave, Phoenix, AZ
 DESCRIPTION:Date: Dec 27 | Time: 8:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-76@mycustomdomain.com
+UID:shifted-edit-event-77@mycustomdomain.com
 DTSTART:20261227T200000
 DTEND:20261227T220000
 SUMMARY:Ziggi&#x27;s Cars & Coffee Gilbert
@@ -619,7 +627,7 @@ LOCATION:860 E Williams Field Rd, Gilbert, AZ
 DESCRIPTION:Date: Dec 27 | Time: 8:00am - 12:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-77@mycustomdomain.com
+UID:shifted-edit-event-78@mycustomdomain.com
 DTSTART:20261227T200000
 DTEND:20261227T220000
 SUMMARY:cruz&#x27;n @ phil&#x27;s
@@ -627,7 +635,7 @@ LOCATION:phil&#x27;s filling station, fountain hills, az
 DESCRIPTION:Date: Dec 27 | Time: 8:00am - 12:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-78@mycustomdomain.com
+UID:shifted-edit-event-79@mycustomdomain.com
 DTSTART:20261227T150000
 DTEND:20261227T170000
 SUMMARY:a mountain meet @99cent.dreams.cc
@@ -635,7 +643,7 @@ LOCATION:Sentinel Peak, tucson, az
 DESCRIPTION:Date: Dec 27 | Time: 3:00pm - sunset
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-79@mycustomdomain.com
+UID:shifted-edit-event-80@mycustomdomain.com
 DTSTART:20261227T170000
 DTEND:20261227T190000
 SUMMARY:Sunday night cruise in
