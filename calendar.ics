@@ -340,14 +340,6 @@ DESCRIPTION:Date: Dec 26 | Time: 7:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
 UID:shifted-edit-event-42@mycustomdomain.com
-DTSTART:20261226T090000
-DTEND:20261226T110000
-SUMMARY:supercar saturday
-LOCATION:mclaren north scottsdale
-DESCRIPTION:Date: Dec 26 | Time: 9:00am - 11:00am
-END:VEVENT
-BEGIN:VEVENT
-UID:shifted-edit-event-43@mycustomdomain.com
 DTSTART:20261227T070000
 DTEND:20261227T090000
 SUMMARY:cars & croissants
@@ -355,7 +347,7 @@ LOCATION:22721 S Ellsworth Rd, Queen Creek, AZ
 DESCRIPTION:Date: Dec 27 | Time: 7:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-44@mycustomdomain.com
+UID:shifted-edit-event-43@mycustomdomain.com
 DTSTART:20261227T070000
 DTEND:20261227T090000
 SUMMARY:air & water @air_and_water_porsches_only
@@ -363,7 +355,7 @@ LOCATION:hava java coffee house, mesa, az
 DESCRIPTION:Date: Dec 27 | Time: 7:00am - 9:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-45@mycustomdomain.com
+UID:shifted-edit-event-44@mycustomdomain.com
 DTSTART:20261227T080000
 DTEND:20261227T100000
 SUMMARY:Custom Cars & Coffee of Central Phoenix
@@ -371,7 +363,7 @@ LOCATION:711 E Missouri Ave, Phoenix, AZ
 DESCRIPTION:Date: Dec 27 | Time: 8:00am - 10:00am
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-46@mycustomdomain.com
+UID:shifted-edit-event-45@mycustomdomain.com
 DTSTART:20261227T200000
 DTEND:20261227T220000
 SUMMARY:Ziggi&#x27;s Cars & Coffee Gilbert
@@ -379,7 +371,7 @@ LOCATION:860 E Williams Field Rd, Gilbert, AZ
 DESCRIPTION:Date: Dec 27 | Time: 8:00am - 12:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-47@mycustomdomain.com
+UID:shifted-edit-event-46@mycustomdomain.com
 DTSTART:20261227T200000
 DTEND:20261227T220000
 SUMMARY:cruz&#x27;n @ phil&#x27;s
@@ -387,7 +379,7 @@ LOCATION:phil&#x27;s filling station, fountain hills, az
 DESCRIPTION:Date: Dec 27 | Time: 8:00am - 12:00pm
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-48@mycustomdomain.com
+UID:shifted-edit-event-47@mycustomdomain.com
 DTSTART:20261227T150000
 DTEND:20261227T170000
 SUMMARY:a mountain meet @99cent.dreams.cc
@@ -395,7 +387,7 @@ LOCATION:Sentinel Peak, tucson, az
 DESCRIPTION:Date: Dec 27 | Time: 3:00pm - sunset
 END:VEVENT
 BEGIN:VEVENT
-UID:shifted-edit-event-49@mycustomdomain.com
+UID:shifted-edit-event-48@mycustomdomain.com
 DTSTART:20261227T170000
 DTEND:20261227T190000
 SUMMARY:Sunday night cruise in
